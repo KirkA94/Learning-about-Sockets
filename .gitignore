@@ -1,1 +1,9 @@
-.classpath .project .settings/ bin/ *.class
+# Eclipse
+ .classpath
+ .project
+ .settings/
+
+ # Compiled output
+
+ bin/
+ *.class
